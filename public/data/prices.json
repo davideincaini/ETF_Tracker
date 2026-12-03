@@ -1,62 +1,62 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T14:30:24Z",
+  "generated_at": "2026-12-03T18:54:54Z",
   "source": "Yahoo Finance chart API (via GitHub Actions)",
   "tickers": {
     "C3M.PA": {
-      "price": 127.9,
+      "price": 127.91,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:04:34Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:11Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "EIMI.MI": {
-      "price": 45.2,
+      "price": 45.91,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:15:01Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:09Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "EM710.MI": {
-      "price": 166.23,
+      "price": 166.39,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:13:30Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:11Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "EXUS.MI": {
-      "price": 40.75,
+      "price": 41.0,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:10:20Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:01Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "IUSQ.DE": {
-      "price": 108.88,
+      "price": 109.44,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:14:59Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:55Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "SGLN.MI": {
-      "price": 65.23,
+      "price": 67.2,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:14:43Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:37:06Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "XDPU.MI": {
-      "price": 13.306,
+      "price": 13.314,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:00:43Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:02Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     },
     "XEON.MI": {
-      "price": 150.966,
+      "price": 150.9997,
       "currency": "EUR",
-      "market_time": "2026-12-02T14:15:28Z",
-      "fetched_at": "2026-12-02T14:30:24Z",
+      "market_time": "2026-12-03T16:35:24Z",
+      "fetched_at": "2026-12-03T18:54:54Z",
       "status": "ok"
     }
   }
