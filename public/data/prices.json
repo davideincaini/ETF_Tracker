@@ -1,62 +1,62 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T22:43:26Z",
+  "generated_at": "2027-01-01T22:48:52Z",
   "source": "Yahoo Finance chart API (via GitHub Actions)",
   "tickers": {
     "C3M.PA": {
       "price": 128.23,
       "currency": "EUR",
       "market_time": "2026-12-31T12:50:22Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "EIMI.MI": {
       "price": 44.51,
       "currency": "EUR",
       "market_time": "2026-12-30T16:35:18Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "EM710.MI": {
       "price": 166.53,
       "currency": "EUR",
       "market_time": "2026-12-30T16:35:09Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "EXUS.MI": {
       "price": 41.265,
       "currency": "EUR",
       "market_time": "2026-12-30T16:35:08Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "IUSQ.DE": {
       "price": 110.98,
       "currency": "EUR",
       "market_time": "2026-12-30T13:05:50Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "SGLN.MI": {
       "price": 64.52,
       "currency": "EUR",
       "market_time": "2026-12-30T16:35:27Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "XDPU.MI": {
       "price": 13.504,
       "currency": "EUR",
       "market_time": "2026-12-30T16:35:16Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     },
     "XEON.MI": {
       "price": 151.351,
       "currency": "EUR",
       "market_time": "2026-12-30T16:35:22Z",
-      "fetched_at": "2026-12-31T22:43:26Z",
+      "fetched_at": "2027-01-01T22:48:52Z",
       "status": "ok"
     }
   }
